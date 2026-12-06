@@ -4,7 +4,7 @@ date: 2026-11-10 22:00:00 +0000
 categories: [softw, tech]
 tags: [Dead code, Ölü kod, Teknik borç, Governance, Risk yönetimi, Feature flag, CI/CD]
 description: "Kurumsal ölçekte ölü kod yönetimi: kanıt seviyeleri, risk matrisi, RACI, expand-contract, canary, CI/CD kalite kapıları, KPI ve 90 günlük uygulama planı."
-image: /assets/images/posts/kurumsal-olu-kod-yonetimi.png
+image: /assets/images/posts/kurumsal-olu-kod-yonetimi.jpg
 toc: true
 ---
 [Ölü Kod Nasıl Bulunur ve Güvenle Silinir?]({{ '/2026/11/10/olu-kod-nasil-bulunur-ve-guvenle-silinir/' | relative_url }}) yazısında ölü kodu bulmanın ve teyit etmenin tekniklerini anlatmıştım. Bu yazı onun kurumsal tarafı: yüzlerce servis, onlarca ekip ve sıkı mevzuat altındaki bir yapıda bu işin **nasıl yönetileceği**.

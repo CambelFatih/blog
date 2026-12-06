@@ -4,7 +4,7 @@ date: 2026-11-03 12:00:00 +0000
 categories: [self-improvement, tech, araclar]
 tags: [KPSS, Deneme sınavı, Zamanlayıcı, Sınav hazırlık]
 description: "KPSS deneme sınavı çözerken süreyi gerçek sınav gibi takip etmen için geliştirdiğim ücretsiz zamanlayıcı: geri sayım, analog ve dijital saat, tek sayfa."
-image: /assets/images/posts/kpss-deneme-sinavi-zamanlayicisi.png
+image: /assets/images/posts/kpss-deneme-sinavi-zamanlayicisi.jpg
 ---
 KPSS'ye hazırlanırken deneme çözmek kadar önemli bir şey daha var: **süreyi gerçek sınav koşullarında yönetmeyi öğrenmek**. Telefonun alarmı ya da masadaki kol saati bunun için pek ideal değil. Alarm bildirimlerle bölünüyor, saatin hangi saatte başladığını ayrıca hesaplaman gerekiyor. Bu yüzden deneme sınavlarında kullanmak için basit bir **sınav zamanlayıcısı** geliştirdim.
 

@@ -4,7 +4,7 @@ date: 2026-11-07 12:00:00 +0000
 categories: [araclar, tech]
 tags: [Vardiya takvimi, Yıllık izin, İzin hesaplama, 2+2+2 vardiya, Vardiyalı çalışma]
 description: "2+2+2 ve diğer vardiya sistemlerinde hangi gün off, hangi gün iş başı olduğunu önceden gör; yıllık iznini off gününe harcamadan en verimli tarihi bul."
-image: /assets/images/posts/vardiya-takvimi-izin-planlayici.png
+image: /assets/images/posts/vardiya-takvimi-izin-planlayici.jpg
 ---
 Vardiyalı çalışan herkesin bildiği bir dert var: Birkaç hafta sonrası için izin planlarken o günlerde sabahçı mı, gececi mi yoksa off mu olacağını kafadan hesaplamak. Takvime bakıp parmakla saymak hem zaman alıyor hem de hataya açık. Sonuç çoğu zaman aynı oluyor: Zaten off olduğun bir güne yıllık izin yazdırıp o günü boşa harcamak.
 
